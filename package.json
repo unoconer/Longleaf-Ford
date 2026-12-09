@@ -1,0 +1,12 @@
+{
+  "name": "longleaf-ford",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for Longleaf Ford — static, zero-dependency build for Cloudflare Pages.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:strict": "STRICT=1 node build.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
